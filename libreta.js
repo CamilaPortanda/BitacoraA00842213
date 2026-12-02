@@ -264,7 +264,11 @@
     'backtracking': '#cf4a1f',
     'fuerza bruta': '#a65d1a',
     'ramificacion y poda': '#0097b2',
-    'reducir y venceras': '#c96ae8'
+    'reducir y venceras': '#c96ae8',
+    'busqueda de patrones': '#6c5ce7',
+    'algoritmos aleatorizados': '#b59a00',
+    'grafos y redes': '#e0457b',
+    'busqueda local': '#5d6d7e'
   };
 
   function colorDe(escuela) {
